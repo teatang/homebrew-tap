@@ -1,9 +1,9 @@
 cask "candy-term" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.1"
-  sha256 arm:   "42e0fac044eb639b9444a80a89c736870ef57fa72fdbeb6d945863479c873e0d",
-         intel: "b0f69c908baea39de24eeb07d3d50121671bdbae031b3387bb1157ff94b3bfee"
+  version "0.2.2"
+  sha256 arm:   "82fdf71f643a0602b673ff81ea690ba85508feaa09b9ad13aabb608c762f2669",
+         intel: "c1b37827ea70cfe18e29ed68b2845c57ca629623b8a1b53d4dace5ee44ed460c"
 
   url "https://github.com/teatang/candy-term/releases/download/v#{version}/candy-term-mac-#{arch}-v#{version}.dmg"
   name "Candy Term"
