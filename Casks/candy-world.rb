@@ -10,8 +10,6 @@ cask "candy-world" do
   desc "AI Agent 3D modeling studio powered by Sculta"
   homepage "https://github.com/teatang/candy-world"
 
-  depends_on macos: ">= :catalina"
-
   app "Candy World.app"
 
   zap trash: [
